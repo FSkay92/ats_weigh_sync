@@ -1,0 +1,3 @@
+C:/dev/ats_weigh_sync/build/CMakeFiles/ats_weigh_sync.dir
+C:/dev/ats_weigh_sync/build/CMakeFiles/ALL_BUILD.dir
+C:/dev/ats_weigh_sync/build/CMakeFiles/ZERO_CHECK.dir

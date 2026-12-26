@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/ats_weigh_sync/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
